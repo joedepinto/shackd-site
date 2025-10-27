@@ -212,7 +212,7 @@ export default function Home() {
 
       {/* FOOTER */}
       <footer className="px-6 py-8 text-center text-slate-500">
-        © {new Date().getFullYear()} Shack’d. All rights reserved.
+        © {new Date().getFullYear()} Shack’d. All rights reserved. • v1
       </footer>
     </main>
   );
